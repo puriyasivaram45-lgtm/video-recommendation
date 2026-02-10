@@ -1,0 +1,16 @@
+.content {
+    text-align: center;
+    margin: 50px auto;
+    background: rgba(0,0,0,0.6); /* semi-transparent overlay */
+    padding: 20px;
+    border-radius: 10px;
+    width: 60%;
+    color: #fff; /* text color */
+}
+body {
+    margin:0;
+    font-family: Arial,sans-serif;
+    background: url('https://tse4.mm.bing.net/th/id/OIP.FbGScGoVsVEwjVzHp3BZNQHaEK?pid=Api&P=0&h=180') no-repeat center center fixed;
+    background-size: cover;
+    color:#fff;
+}

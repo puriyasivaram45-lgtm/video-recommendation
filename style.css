@@ -1,0 +1,41 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:url("https://tse4.mm.bing.net/th/id/OIP.FbGScGoVsVEwjVzHp3BZNQHaEK?pid=Api&P=0&h=180") no-repeat center center fixed;
+  background-size:cover;
+  color:#fff;
+}
+header nav{
+  background:rgba(0,0,0,0.7);
+  padding:15px;
+  text-align:center;
+}
+header nav a{
+  color:#fff;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.hero, .content{
+  text-align:center;
+  margin:50px auto;
+  background:rgba(0,0,0,0.6);
+  padding:20px;
+  border-radius:10px;
+  width:60%;
+}
+.hero input{ padding:10px; width:250px; }
+.hero button, .content button{ padding:10px; }
+#resultsContainer{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:15px;
+  margin-top:20px;
+}
+.video-card{
+  background:rgba(255,255,255,0.1);
+  padding:10px;
+  border-radius:8px;
+  text-align:center;
+}
+.video-card img{ width:100%; border-radius:5px; }
